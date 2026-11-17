@@ -16,10 +16,12 @@ Stage files by explicit path rather than `git add -A`.
 
 # Posting as the user
 
-When posting on GitLab (or similar) with the user's credentials, e.g. MR/issue
+When posting comments on GitLab (or similar) with the user's credentials, e.g. MR/issue
 comments or thread replies, start the comment with this header (then a blank line):
 
 > 🤖 **Posted autonomously by Claude Code**
+
+Don't add it to MR/PR descriptions: they already end with the attribution footer.
 
 # Writing for others
 
