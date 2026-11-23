@@ -22,6 +22,7 @@ find_program MAIM maim || true
 find_program NODE node || true
 find_program PACTL pactl || true
 find_program PICOM picom || true
+find_program PIXI pixi || true
 find_program PLAYERCTL playerctl || true
 find_program PREK prek || true
 find_program PULSEAUDIO pulseaudio || true

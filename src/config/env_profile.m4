@@ -172,6 +172,9 @@ m4_ifdef({<<m4_env_config_CARGO_BIN>>},m4_dnl
 PATH="$(pathprepend_if_isdir "$PATH" "m4_env_config_CARGO_BIN")"
 )m4_dnl
 
+# Binaries managed by pixi global, including pixi itself
+PATH="$(pathprepend_if_isdir "$PATH" "m4_env_config_XDG_DATA_HOME/pixi/bin")"
+
 export PATH
 export LD_LIBRARY_PATH
 # Make sure that MANPATH (if non-empty) ends in a ':' so that the system
