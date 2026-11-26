@@ -36,3 +36,17 @@ now, not the change that produced it. Don't narrate what the code used to do or 
 longer does (e.g. "No debouncing here: the agent now..."); that history belongs in
 commit messages and MR/PR descriptions. Exception: when historical behaviour still
 matters to the reader, e.g. for backward compatibility.
+
+# Line breaks in prose
+
+In code comments, documentation, markdown and other text read in raw form, put each sentence on its own line.
+Don't hard-wrap at a fixed width.
+If a sentence is too long for one line (e.g. a linter's line-length limit),
+break it at a natural phrase boundary, like this one.
+If there's no good boundary, consider rewording so the breaks fall naturally,
+e.g. split the sentence or reorder its clauses.
+
+Why:
+- Readability: a reader sees each point whole.
+  In code comments especially, a sentence that continues on the next line is easy to miss.
+- Clean diffs: editing one sentence changes one line, without reflowing its neighbours.
