@@ -275,6 +275,7 @@ CONFIG_INSTALL:=\
 	$(CONFIG_INSTALL_VIM_DIRECT)\
 	$(CONFIG_FBI)\
 	claude/rules/python.md\
+	claude/rules/testing.md\
 	claude/settings.json\
 	fish/functions/xcb.fish\
 	gkrellm/user-config-cpu\
