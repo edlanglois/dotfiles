@@ -37,6 +37,13 @@ Why:
   In code comments especially, a sentence that continues on the next line is easy to miss.
 - Clean diffs: editing one sentence changes one line, without reflowing its neighbours.
 
+# Code review
+
+When reviewing code, read the rule files in `m4_env_config_XDG_CONFIG_HOME/claude/rules/`
+that apply to the changed files, and use them as review criteria.
+They are the user's preferences:
+where a project's own conventions differ, follow the project's.
+
 # Posting as the user
 
 When posting comments on GitLab (or similar) with the user's credentials,
